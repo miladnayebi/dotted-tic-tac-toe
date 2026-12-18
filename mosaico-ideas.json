@@ -1,0 +1,32 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Dotted Tic Tac Toe",
+    "content_type": "software",
+    "category_id": 26,
+    "tags": ["game", "tic-tac-toe", "two-player", "dot-matrix"]
+  },
+  "firmware": "build/dotted_tic_tac_toe-system-update.irisfw",
+  "website": {
+    "readme": "release/website/readme.md",
+    "changelog": "release/website/changelog.md",
+    "covers": ["release/website/cover.png"]
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "zh-CN": {
+        "name": "点阵井字棋",
+        "description": "点阵风格的井字棋。与设备对战，或两人同屏对战。轻点格子落子；游戏中长按屏幕返回菜单。",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      },
+      "en": {
+        "name": "Dotted Tic Tac Toe",
+        "description": "Tic tac toe in dot-matrix style. Play against the device or a friend on one screen. Tap a cell to play; hold the screen during a game to return to the menu.",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      }
+    }
+  }
+}

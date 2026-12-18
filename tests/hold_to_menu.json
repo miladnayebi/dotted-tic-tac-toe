@@ -1,0 +1,62 @@
+{
+ "events": [
+  {
+   "frame": 2,
+   "type": "tap",
+   "track": 1,
+   "x": 240,
+   "y": 317
+  },
+  {
+   "frame": 5,
+   "type": "tap",
+   "track": 1,
+   "x": 140,
+   "y": 145
+  },
+  {
+   "frame": 8,
+   "type": "tap",
+   "track": 1,
+   "x": 140,
+   "y": 245
+  },
+  {
+   "frame": 11,
+   "type": "tap",
+   "track": 1,
+   "x": 240,
+   "y": 145
+  },
+  {
+   "frame": 14,
+   "type": "tap",
+   "track": 1,
+   "x": 240,
+   "y": 245
+  },
+  {
+   "frame": 17,
+   "type": "tap",
+   "track": 1,
+   "x": 340,
+   "y": 145
+  },
+  {
+   "frame": 40,
+   "type": "pointer",
+   "track": 1,
+   "x": 240,
+   "y": 245,
+   "pressed": true
+  },
+  {
+   "frame": 75,
+   "type": "pointer",
+   "track": 1,
+   "x": 240,
+   "y": 245,
+   "pressed": false
+  }
+ ]
+}
